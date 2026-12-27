@@ -10,7 +10,7 @@ import java.util.Objects;
 import java.util.function.BiPredicate;
 import java.util.stream.Collectors;
 
-public class SuitableForAttackUnitsFinderImpl implements SuitableForAttackUnitsFinder {
+public final class SuitableForAttackUnitsFinderImpl implements SuitableForAttackUnitsFinder {
     private static final BiPredicate<Unit, Unit> LEFT_ARMY = (o1, o2) -> o1.getxCoordinate() > o2.getxCoordinate();
     private static final BiPredicate<Unit, Unit> RIGHT_ARMY = (o1, o2) -> o1.getxCoordinate() < o2.getxCoordinate();
     private static final int MAX_HEIGHT = 21;
