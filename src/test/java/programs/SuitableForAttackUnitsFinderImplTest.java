@@ -11,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static programs.TestUnits.at;
 
-class SuitableForAttackUnitsFinderImplTest {
+final class SuitableForAttackUnitsFinderImplTest {
     private final SuitableForAttackUnitsFinderImpl finder =
             new SuitableForAttackUnitsFinderImpl();
 

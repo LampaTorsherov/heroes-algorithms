@@ -10,7 +10,7 @@ import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
 import static programs.TestUnits.template;
 
-class GeneratePresetImplTest {
+final class GeneratePresetImplTest {
     private final GeneratePresetImpl generator = new GeneratePresetImpl();
 
     private static List<Unit> defaultTemplates() {
